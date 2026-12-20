@@ -409,7 +409,7 @@ namespace KlubFitness
 
         private void Wyczysc_Karnet_Click(object sender, RoutedEventArgs e) => WyczyscKarnet();
 
-        // ZAKŁADKA 3: RECEPCJA
+        // RECEPCJA
 
         private void Zarejestruj_Wejscie_Click(object sender, RoutedEventArgs e)
         {
